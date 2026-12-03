@@ -186,11 +186,14 @@ python collect_and_annotate.py --collect --pages ../sources.txt
 <img width="1472" height="590" alt="image" src="https://github.com/user-attachments/assets/ac3ec510-b301-4a7c-9ee2-3b789906570d" />
 
 
-Clean and augment the collected images:
+Clean and raw the collected images:
 
 ```bash
-python augment_dataset.py
+python clean_dataset.py
 ```
+<img width="1473" height="1020" alt="image" src="https://github.com/user-attachments/assets/00f51d60-62c3-4c21-8621-64dd12876c8b" />
+
+<img width="1468" height="977" alt="image" src="https://github.com/user-attachments/assets/35dfada1-5d3f-41bf-8a6f-ca53f029d7f5" />
 
 
 Generate Annotate of Collected images:
@@ -198,11 +201,21 @@ Generate Annotate of Collected images:
 ```bash
 python phase1_collect_annotate.py --annotate
 ```
+<img width="1486" height="965" alt="image" src="https://github.com/user-attachments/assets/b47c55cc-3229-4da7-9e8a-12edafe8d172" />
+
+
 
 Validate the augmented dataset:
 
 ```bash
 python validate_augmented.py
+```
+<img width="1485" height="987" alt="image" src="https://github.com/user-attachments/assets/ea071ebd-15f6-413c-9496-23fddecc6c68" />
+
+visualize:
+
+```bash
+python visualize_annotations.py
 ```
 
 **Output:**
@@ -210,6 +223,12 @@ python validate_augmented.py
 - COCO JSON annotations.
 - Augmented images.
 - Updated bounding box coordinates.
+  <img width="1920" height="1440" alt="robot_0001" src="https://github.com/user-attachments/assets/d1b38312-4c7a-42dd-a00d-43cb1bc75a3c" />
+  <img width="1280" height="960" alt="robot_0002" src="https://github.com/user-attachments/assets/1b8ece97-e331-45e2-957a-e97e05d24fe9" />
+  <img width="1280" height="970" alt="robot_0003" src="https://github.com/user-attachments/assets/2f4436ae-db38-48cf-823e-839b260a97b7" />
+
+
+
 
 ### Phase 2: Deep Learning Model
 
@@ -218,12 +237,16 @@ Prepare the dataset:
 ```bash
 python dataset.py
 ```
+<img width="1468" height="985" alt="image" src="https://github.com/user-attachments/assets/c18cd0e2-1ddb-4a3b-91c4-bdb310897975" />
+
 
 Create the training and validation split:
 
 ```bash
 python split_dataset.py
 ```
+<img width="1472" height="977" alt="image" src="https://github.com/user-attachments/assets/ef54f279-e27e-499b-b589-a167beb7f4aa" />
+
 
 Train the custom CNN:
 
@@ -265,13 +288,15 @@ Prepare dataset audit information:
 ```bash
 python prepare_audit_data.py
 ```
+<img width="1471" height="967" alt="image" src="https://github.com/user-attachments/assets/af6430f3-e39c-460c-acf7-c139fa7b2bfa" />
 
 Generate embeddings and store them in Qdrant:
 
 ```bash
 python ingest_audit.py
 ```
-<img width="1471" height="967" alt="image" src="https://github.com/user-attachments/assets/af6430f3-e39c-460c-acf7-c139fa7b2bfa" />
+<img width="1472" height="1026" alt="image" src="https://github.com/user-attachments/assets/edc46b24-23f9-452c-8013-c3f24c71c332" />
+
 
 Start the LLM auditor:
 
@@ -451,7 +476,5 @@ Create `data/lora_examples.jsonl` with curated, correct question/context/answer 
 ## Author
 
 **Siddhesh More**
-
-Computer Engineering Student
 
 **Project:** RoboInspect AI – Industrial Robotic Arm Vision & Data Intelligence System
