@@ -183,6 +183,8 @@ Collect robotic arm images using Playwright and generate object annotations usin
 ```bash
 python collect_and_annotate.py
 ```
+<img width="1472" height="590" alt="image" src="https://github.com/user-attachments/assets/ac3ec510-b301-4a7c-9ee2-3b789906570d" />
+
 
 Clean and augment the collected images:
 
