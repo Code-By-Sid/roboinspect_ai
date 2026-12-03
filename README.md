@@ -181,7 +181,7 @@ Run commands from the `src` directory unless otherwise specified.
 Collect robotic arm images using Playwright and generate object annotations using Grounding DINO.
 
 ```bash
-python collect_and_annotate.py
+python collect_and_annotate.py --collect --pages ../sources.txt
 ```
 <img width="1472" height="590" alt="image" src="https://github.com/user-attachments/assets/ac3ec510-b301-4a7c-9ee2-3b789906570d" />
 
@@ -190,6 +190,13 @@ Clean and augment the collected images:
 
 ```bash
 python augment_dataset.py
+```
+
+
+Generate Annotate of Collected images:
+
+```bash
+python phase1_collect_annotate.py --annotate
 ```
 
 Validate the augmented dataset:
@@ -223,12 +230,16 @@ Train the custom CNN:
 ```bash
 python train.py
 ```
+<img width="1468" height="621" alt="image" src="https://github.com/user-attachments/assets/04e32b68-9172-4158-85bb-704e2f0a8e68" />
+
 
 Evaluate the model:
 
 ```bash
 python evaluate.py
 ```
+<img width="1471" height="695" alt="image" src="https://github.com/user-attachments/assets/9e6bdaa4-33bd-49bf-9c27-6dfda5b921fc" />
+
 
 **Output:**
 - Trained CNN model.
@@ -260,12 +271,14 @@ Generate embeddings and store them in Qdrant:
 ```bash
 python ingest_audit.py
 ```
+<img width="1471" height="967" alt="image" src="https://github.com/user-attachments/assets/af6430f3-e39c-460c-acf7-c139fa7b2bfa" />
 
 Start the LLM auditor:
 
 ```bash
 python llm_auditor.py Which component has the highest number of annotations?
 ```
+
 
 Other example queries:
 
@@ -280,6 +293,9 @@ python llm_auditor.py Find small bounding boxes in the dataset.
 ```bash
 python llm_auditor.py What are the training metrics?
 ```
+
+<img width="1460" height="842" alt="image" src="https://github.com/user-attachments/assets/195865b0-362e-47e5-8cde-0b7c6b703900" />
+
 
 ---
 
