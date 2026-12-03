@@ -1,0 +1,27 @@
+# Core project
+playwright==1.51.0
+requests==2.32.3
+Pillow==11.1.0
+opencv-python==4.11.0.86
+numpy==2.2.3
+
+# Phase 1 foundation models (install torch separately for your CUDA version if needed)
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.49.0
+accelerate==1.4.0
+
+# Phase 2
+tensorboard==2.19.0
+
+# Phase 3 RAG
+qdrant-client==1.13.2
+sentence-transformers==3.4.1
+
+# Optional Neo4j graph
+neo4j==5.28.1
+# Optional Gemini API
+google-genai==1.7.0
+# Optional LoRA fine-tuning
+datasets==3.3.2
+peft==0.14.0

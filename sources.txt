@@ -1,0 +1,8 @@
+# Add gallery or image-page URLs that permit automated access and reuse, one URL per line.
+# Avoid login-protected pages and respect each website's terms, robots rules, and image licenses.
+https://commons.wikimedia.org/wiki/Category:Industrial_robots
+https://commons.wikimedia.org/wiki/Category:Robot_arms
+https://commons.wikimedia.org/wiki/Category:ABB_robots
+https://commons.wikimedia.org/wiki/Category:FANUC_robots
+https://commons.wikimedia.org/wiki/Category:KUKA_robots
+https://commons.wikimedia.org/wiki/Category:End_effector
