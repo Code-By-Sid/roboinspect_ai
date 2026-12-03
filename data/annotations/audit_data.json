@@ -1,0 +1,34 @@
+{
+  "total_images": 573,
+  "total_annotations": 5775,
+  "classes": {
+    "robot_arm": {
+      "annotation_count": 4668,
+      "average_bbox_area": 145184.2913971557
+    },
+    "robot_joint": {
+      "annotation_count": 0,
+      "average_bbox_area": 0
+    },
+    "robot_link": {
+      "annotation_count": 0,
+      "average_bbox_area": 0
+    },
+    "end_effector": {
+      "annotation_count": 0,
+      "average_bbox_area": 0
+    },
+    "gripper": {
+      "annotation_count": 1107,
+      "average_bbox_area": 59273.65600110175
+    },
+    "robot_base": {
+      "annotation_count": 0,
+      "average_bbox_area": 0
+    },
+    "tool_flange": {
+      "annotation_count": 0,
+      "average_bbox_area": 0
+    }
+  }
+}
