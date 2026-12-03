@@ -13,10 +13,13 @@ accelerate==1.4.0
 
 # Phase 2
 tensorboard==2.19.0
+scikit-learn==1.9.1
+
 
 # Phase 3 RAG
 qdrant-client==1.13.2
 sentence-transformers==3.4.1
+ollama==0.6.4
 
 # Optional Neo4j graph
 neo4j==5.28.1
